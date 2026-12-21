@@ -1,8 +1,12 @@
 numpy
 pandas
-matplotlib
 scikit-learn
-tensorflow
+tensorflow>=2.16
 fastapi
-pydantic
 uvicorn
+pydantic>=2
+streamlit
+altair
+requests
+yfinance
+arch

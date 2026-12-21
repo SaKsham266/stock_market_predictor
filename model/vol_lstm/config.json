@@ -1,0 +1,66 @@
+{
+  "features": [
+    "r1",
+    "r5",
+    "ma10",
+    "vol10",
+    "hl",
+    "volu"
+  ],
+  "window": 60,
+  "horizon_days": 5,
+  "feature_mean": [
+    0.0006018794374540448,
+    0.0030129621736705303,
+    0.0029460943769663572,
+    0.017877914011478424,
+    0.02913922443985939,
+    0.03345619514584541
+  ],
+  "feature_std": [
+    0.020350616425275803,
+    0.045159127563238144,
+    0.03359612450003624,
+    0.009956873022019863,
+    0.02101866714656353,
+    0.5380664467811584
+  ],
+  "target_mean": -4.229653835296631,
+  "target_std": 0.5666869282722473,
+  "model_files": [
+    "seed0.keras",
+    "seed1.keras",
+    "seed2.keras"
+  ],
+  "naive_bias": -0.001661942787866349,
+  "ewma_bias": -0.16699161551348096,
+  "trained_on": [
+    "ASIANPAINT",
+    "AXISBANK",
+    "BAJFINANCE",
+    "BHARTIARTL",
+    "HDFCBANK",
+    "HINDUNILVR",
+    "ICICIBANK",
+    "INFY",
+    "ITC",
+    "KOTAKBANK",
+    "LT",
+    "MARUTI",
+    "NESTLEIND",
+    "RELIANCE",
+    "SBIN",
+    "SUNPHARMA",
+    "TCS",
+    "TITAN",
+    "ULTRACEMCO",
+    "WIPRO"
+  ],
+  "data_through": "2026-12-18",
+  "validation_from": "2025-02-19",
+  "validation_mae_pct_per_day": [
+    0.4714,
+    0.4725,
+    0.4708
+  ]
+}
