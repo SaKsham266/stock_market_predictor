@@ -16,3 +16,6 @@ __pycache__/
 
 # Environment variables
 .env
+# Downloaded / generated data (rebuild with research/download_data.py and research/clean.py)
+data/
+runs/

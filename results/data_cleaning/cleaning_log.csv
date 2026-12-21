@@ -1,0 +1,67 @@
+ticker,date,action,detail
+LT,2006-09-27,fixed row,prices were halved a day before the 1:1 bonus; multiplied by 2
+NESTLEIND,2006-01-02..2010-01-07,dropped rows,988 placeholder rows before NSE trading began on 2010-01-08
+RELIANCE,2006-01-02..2006-01-17,dropped rows,11 rows before the 2006 demerger ex-date (inconsistent adjustment)
+RELIANCE,2023-07-20,demerger re-adjusted,"Jio Financial: Yahoo factor 0.9230, exchange factor 0.9079; earlier prices x0.9836"
+ITC,2025-01-06,demerger re-adjusted,"ITC Hotels: Yahoo factor 0.9629, exchange factor 0.9460; earlier prices x0.9824"
+WIPRO,2013-04-09,demerger adjusted (approx.),"raw ex-date move -12.3%, set to other stocks' median -1.1%; earlier prices x0.8871"
+ASIANPAINT,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+ASIANPAINT,2026-12-21,dropped rows,incomplete trading day
+ASIANPAINT,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+AXISBANK,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+AXISBANK,2026-12-21,dropped rows,incomplete trading day
+AXISBANK,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+BAJFINANCE,"2008-11-27, 2009-04-30, 2009-05-18, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,8 zero-volume rows (exchange holidays)
+BAJFINANCE,2026-12-21,dropped rows,incomplete trading day
+BAJFINANCE,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+BHARTIARTL,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+BHARTIARTL,2026-12-21,dropped rows,incomplete trading day
+BHARTIARTL,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+HDFCBANK,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+HDFCBANK,2026-12-21,dropped rows,incomplete trading day
+HDFCBANK,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+HINDUNILVR,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+HINDUNILVR,2026-12-21,dropped rows,incomplete trading day
+HINDUNILVR,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+ICICIBANK,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+ICICIBANK,2026-12-21,dropped rows,incomplete trading day
+ICICIBANK,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+INFY,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+INFY,2026-12-21,dropped rows,incomplete trading day
+INFY,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+ITC,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2026-01-15",dropped rows,6 zero-volume rows (exchange holidays)
+ITC,2026-12-21,dropped rows,incomplete trading day
+ITC,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+KOTAKBANK,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+KOTAKBANK,2026-12-21,dropped rows,incomplete trading day
+KOTAKBANK,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+LT,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+LT,2026-12-21,dropped rows,incomplete trading day
+LT,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+MARUTI,"2007-12-18, 2008-01-30, 2008-11-20, 2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2015-08-12, 2025-03-18, 2026-01-15",dropped rows,11 zero-volume rows (exchange holidays)
+MARUTI,2026-12-21,dropped rows,incomplete trading day
+MARUTI,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+NESTLEIND,"2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,4 zero-volume rows (exchange holidays)
+NESTLEIND,2026-12-21,dropped rows,incomplete trading day
+NESTLEIND,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+RELIANCE,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+RELIANCE,2026-12-21,dropped rows,incomplete trading day
+RELIANCE,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+SBIN,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+SBIN,2026-12-21,dropped rows,incomplete trading day
+SBIN,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+SUNPHARMA,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+SUNPHARMA,2026-12-21,dropped rows,incomplete trading day
+SUNPHARMA,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+TCS,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+TCS,2026-12-21,dropped rows,incomplete trading day
+TCS,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+TITAN,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+TITAN,2026-12-21,dropped rows,incomplete trading day
+TITAN,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+ULTRACEMCO,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+ULTRACEMCO,2026-12-21,dropped rows,incomplete trading day
+ULTRACEMCO,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
+WIPRO,"2008-11-27, 2009-04-30, 2009-10-13, 2014-04-24, 2014-10-15, 2025-03-18, 2026-01-15",dropped rows,7 zero-volume rows (exchange holidays)
+WIPRO,2026-12-21,dropped rows,incomplete trading day
+WIPRO,2020-01-01..2021-12-31,dropped rows,499 COVID-period rows
